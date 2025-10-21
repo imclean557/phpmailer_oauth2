@@ -5,7 +5,7 @@
   "homepage": "https://drupal.org/project/phpmailer_oauth2",
   "license": "GPL-2.0+",
   "require": {
-    "drupal/phpmailer_smtp": "^2.1.0",
+    "drupal/phpmailer_smtp": "^2.4.0",
     "thenetworg/oauth2-azure": "^2.0.1"
   },
   "authors": [
